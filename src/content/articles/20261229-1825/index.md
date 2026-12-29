@@ -23,9 +23,9 @@ facebook: 'No'
 audio: 'No'
 tags:
   - '#shivganj'
-featured: true
-breaking: true
-draft: true
+featured: false
+breaking: false
+draft: false
 ---
 
 राम कथा
