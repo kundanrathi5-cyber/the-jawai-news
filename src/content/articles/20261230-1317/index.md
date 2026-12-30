@@ -24,7 +24,7 @@ excerpt: |-
 category: rajasthan
 author: kundanmal-rathi
 date: 2026-12-30T07:47:00Z
-cover: 1001770204.webp
+cover: 1001770223.webp
 cover_alt: 'No'
 cover_caption: 'No'
 photos: []
