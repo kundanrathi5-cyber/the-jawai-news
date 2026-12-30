@@ -27,7 +27,9 @@ date: 2026-12-30T07:47:00Z
 cover: 1001770223.webp
 cover_alt: 'No'
 cover_caption: 'No'
-photos: []
+photos:
+  - image: 1001770223.webp
+    caption: ''
 youtube: 'No'
 facebook: 'No'
 audio: 'No'
